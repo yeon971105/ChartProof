@@ -7,11 +7,11 @@ ChartProof is a review workspace for research, analytics, and editorial teams. D
 **Output:** A review queue with source pages and highlighted regions, plus an audit trail of human approvals.  
 **Model:** Muse Ember through the Meta Model API, used on an explicit evidence review.
 
-[Watch the demo](https://youtu.be/iyH-qt2ogbs) | [See the benchmark](Benchmark-Summary.json)
+[Try the sample review](https://chartproof-sample-review.yeon971105.chatgpt.site) | [Watch the demo](https://youtu.be/iyH-qt2ogbs) | [See the benchmark](Benchmark-Summary.json)
 
 ## Try it locally
 
-The video runs through the **Sessions** workspace. This repository does not yet link to a hosted instance. The local address below only works after you start ChartProof on your computer.
+The video runs through the **Sessions** workspace. The public sample review opens the original and revised Redfern Transit evidence without installing anything. It replays a recorded Muse Ember result; it does not accept new uploads or make a live model call. The local address below only works after you start ChartProof on your computer.
 
 1. Follow [Run locally](#run-locally), then open `http://127.0.0.1:8000/sessions` in your browser.
 2. In **Sessions**, load the synthetic [original](Sample-Original.pdf) and [revision](Sample-Revision.pdf). Inspect **Summary**, then **Review**. Open a source link to compare the evidence at its original position.

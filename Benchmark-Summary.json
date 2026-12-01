@@ -1,0 +1,16 @@
+{
+  "pairs_completed": 25,
+  "pipeline_cases": 150,
+  "expected_review": 100,
+  "expected_controls": 50,
+  "exact_source_pairs": 150,
+  "reviews_found": 99,
+  "reviews_found_with_revised_citations_and_both_source_pages": 99,
+  "controls_correct": 50,
+  "false_alerts": 0,
+  "unscored": 0,
+  "live_pairs": 25,
+  "states": {
+    "live": 150
+  }
+}

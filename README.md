@@ -7,11 +7,13 @@ ChartProof is a review workspace for research, analytics, and editorial teams. D
 **Output:** A review queue with source pages and highlighted regions, plus an audit trail of human approvals.  
 **Model:** Muse Ember through the Meta Model API, used on an explicit evidence review.
 
-[Watch the 3-minute demo](https://youtu.be/iyH-qt2ogbs) | [See the benchmark](Benchmark-Summary.json)
+[Watch the demo](https://youtu.be/iyH-qt2ogbs) | [See the benchmark](Benchmark-Summary.json)
 
-## Try it
+## Try it locally
 
-1. Start the app and open [Revision Editor](http://127.0.0.1:8000/evidence/editor).
+The video runs through the **Sessions** workspace. This repository does not yet link to a hosted instance. The local address below only works after you start ChartProof on your computer.
+
+1. Follow [Run locally](#run-locally), then open `http://127.0.0.1:8000/sessions` in your browser.
 2. In **Sessions**, load the synthetic [original](Sample-Original.pdf) and [revision](Sample-Revision.pdf). Inspect **Summary**, then **Review**. Open a source link to compare the evidence at its original position.
 3. To reproduce the publisher example, use the official ONS household-income-inequality bulletin for the financial year ending 2021: [original, Figure 4 on p. 8](https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/householdincomeinequalityfinancial/financialyearending2021/previous/v1/pdf#page=8) and [corrected, Figure 4 on p. 9](https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/householdincomeinequalityfinancial/financialyearending2021/pdf#page=9). In **Review**, choose **Check public chart with Muse Ember**. This step requires an approved key and exact publisher PDF bytes.
 
